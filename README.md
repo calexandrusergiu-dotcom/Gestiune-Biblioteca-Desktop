@@ -29,7 +29,7 @@ Diagrama UML a aplicației:
 
 Prototipul interactiv al interfeței grafice a fost realizat în Figma.
 
-[Deschide prototipul Figma]([https://www.figma.com/files/team/1700057739606839055/recents-and-sharing/recently-viewed?fuid=1700057738250780530])
+[Deschide prototipul Figma](https://www.figma.com/design/7VupuEkmIrJcoVfMTCBVIA/Untitled?node-id=0-1&p=f&t=HZIuKUgoFvPH03Fm-0)
 
 ## 6. Structura repository-ului
 
